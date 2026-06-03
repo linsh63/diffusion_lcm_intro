@@ -1,0 +1,20 @@
+doc/brain/
+
+# Local Hugging Face credentials and caches.
+hf_cache/
+
+# Downloaded model weights and generated experiment artifacts.
+models/
+outputs/
+logs/
+
+# Python caches.
+__pycache__/
+*.py[cod]
+
+# Large or machine-local training/evaluation artifacts.
+checkpoints/
+runs/
+wandb/
+
+# Keep CSV summaries trackable by default.

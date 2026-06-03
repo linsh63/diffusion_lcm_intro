@@ -1,0 +1,44 @@
+[
+  {
+    "id": "portrait",
+    "category": "portrait",
+    "prompt": "a realistic portrait photo of a young scientist wearing a white lab coat in a modern laboratory, natural skin texture, soft studio lighting, sharp focus",
+    "negative_prompt": "low quality, blurry, distorted face, bad anatomy, extra fingers, watermark, text"
+  },
+  {
+    "id": "animal",
+    "category": "animal",
+    "prompt": "a red fox sitting in fresh snow in a quiet pine forest, detailed fur, natural wildlife photography, shallow depth of field",
+    "negative_prompt": "low quality, blurry, deformed animal, extra legs, cartoon, watermark, text"
+  },
+  {
+    "id": "landscape",
+    "category": "landscape",
+    "prompt": "a wide mountain valley at sunrise with a clear river, golden light on snowy peaks, realistic landscape photography, high detail",
+    "negative_prompt": "low quality, blurry, oversaturated, noisy, distorted horizon, watermark, text"
+  },
+  {
+    "id": "complex_scene",
+    "category": "complex_scene",
+    "prompt": "a busy futuristic city street at night with pedestrians, neon signs, rain reflections, flying vehicles, detailed architecture, cinematic realism",
+    "negative_prompt": "low quality, blurry, messy composition, unreadable text, distorted buildings, watermark"
+  },
+  {
+    "id": "bright_image",
+    "category": "extreme_bright",
+    "prompt": "a bright white minimalist kitchen filled with strong morning sunlight, clean marble surfaces, reflective metal details, high key photography",
+    "negative_prompt": "low quality, blurry, dark, underexposed, dirty surfaces, watermark, text"
+  },
+  {
+    "id": "dark_image",
+    "category": "extreme_dark",
+    "prompt": "a dark medieval library lit only by a few candles, deep shadows, old wooden shelves, mysterious atmosphere, realistic low key photography",
+    "negative_prompt": "low quality, blurry, overexposed, flat lighting, noisy, watermark, text"
+  },
+  {
+    "id": "multi_object",
+    "category": "multi_object",
+    "prompt": "a wooden table with a red apple, a blue ceramic cup, a silver key, an open notebook, and a small green plant, realistic still life photography",
+    "negative_prompt": "low quality, blurry, missing objects, extra objects, distorted shapes, watermark, text"
+  }
+]
